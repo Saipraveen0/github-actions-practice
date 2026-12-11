@@ -6,6 +6,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: step-1
-        run: echo 'Starting the workflow'
+        run: | echo 'Starting the workflow'
+               echo 'step-2 after starting workflow'
       - name: step-2
         run: echo 'End of the workflow'
